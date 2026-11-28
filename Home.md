@@ -1,4 +1,4 @@
-PotPourri wiki
+PotPourri Wiki
 ===
 <br>
 
